@@ -1,0 +1,25 @@
+{
+    "name": "made-in-china-scraper-example",
+    "version": "1.0.0",
+    "description": "Scrape B2B product data from Made-in-China.com - prices, MOQ, supplier info, and more",
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "node src/test.js"
+    },
+    "keywords": [
+        "made-in-china",
+        "scraper",
+        "b2b",
+        "wholesale",
+        "web-scraping",
+        "china-sourcing",
+        "apify",
+        "ecommerce"
+    ],
+    "author": "wfgsss",
+    "license": "MIT",
+    "dependencies": {
+        "cheerio": "^1.0.0-rc.12"
+    }
+}

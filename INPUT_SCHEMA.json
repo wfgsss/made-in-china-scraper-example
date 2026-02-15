@@ -1,0 +1,24 @@
+{
+    "title": "Made-in-China.com Scraper Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "searchKeywords": {
+            "title": "Search Keywords",
+            "type": "array",
+            "description": "List of keywords to search for on Made-in-China.com",
+            "editor": "stringList",
+            "default": ["bluetooth speaker"],
+            "items": { "type": "string" }
+        },
+        "maxPages": {
+            "title": "Max Pages Per Keyword",
+            "type": "integer",
+            "description": "Maximum number of search result pages to scrape per keyword (each page has ~20-30 products)",
+            "default": 3,
+            "minimum": 1,
+            "maximum": 50
+        }
+    },
+    "required": ["searchKeywords"]
+}
